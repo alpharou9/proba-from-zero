@@ -10,7 +10,7 @@ Everything is in English and written for someone starting from zero: every solut
 
 ## How to use
 
-**Online (easiest):** open **https://alpharou9.github.io/probability-1-revision-kit/**. Nothing to install, and it works on a phone.
+**Online (easiest):** open **https://alpharou9.github.io/proba-from-zero/**. Nothing to install, and it works on a phone.
 
 **Offline:**
 1. On this page, click the green **Code** button, then **Download ZIP**.
