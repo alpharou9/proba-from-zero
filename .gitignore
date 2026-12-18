@@ -1,0 +1,11 @@
+# Personal notes and the original course files (not shared)
+private/
+
+# Build output and dependencies
+build/
+tools/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

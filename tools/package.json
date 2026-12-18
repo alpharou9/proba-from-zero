@@ -1,0 +1,18 @@
+{
+  "name": "probability-kit-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Builds the PDFs and the interactive page of the Probability I revision kit.",
+  "scripts": {
+    "build": "node build-all.js",
+    "build:pdf": "node build-all.js pdf",
+    "build:interactive": "node build-all.js interactive"
+  },
+  "license": "CC-BY-NC-4.0",
+  "type": "commonjs",
+  "dependencies": {
+    "katex": "^0.16.47",
+    "marked": "^12.0.2",
+    "marked-katex-extension": "^5.1.13"
+  }
+}
