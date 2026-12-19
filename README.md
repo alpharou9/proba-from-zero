@@ -10,8 +10,6 @@ Everything is in English and written for someone starting from zero: every solut
 
 ## How to use
 
-**How long?** About **45 hours** from zero to exam-ready: 4 h prerequisites, 5 h summary, 20 h for the 41 exercises, 15 h for the mock and the 5 finals. That's about 3 weeks at 2 hours a day (about 30 hours if you already have the basics).
-
 **Online (easiest):** open **https://alpharou9.github.io/proba-from-zero/**. Nothing to install, and it works on a phone.
 
 **Offline:**
