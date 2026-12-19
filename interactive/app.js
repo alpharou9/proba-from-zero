@@ -1,4 +1,4 @@
-/* Probability I — interactive revision kit. No framework, no network: data.js + KaTeX. */
+/* Proba from zero — Probability I interactive revision kit. No framework, no network: data.js + KaTeX. */
 (function () {
   'use strict';
   const D = window.PROB_DATA;

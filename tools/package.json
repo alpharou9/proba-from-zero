@@ -2,7 +2,7 @@
   "name": "probability-kit-tools",
   "version": "1.0.0",
   "private": true,
-  "description": "Builds the PDFs and the interactive page of the Probability I revision kit.",
+  "description": "Builds the PDFs and the interactive page of Proba from zero, the Probability I revision kit.",
   "scripts": {
     "build": "node build-all.js",
     "build:pdf": "node build-all.js pdf",

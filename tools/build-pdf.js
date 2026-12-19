@@ -26,7 +26,7 @@ const body = marked.parse(src);
 const base = dense ? 9.6 : 11;
 const css = `
 @page { size: A4; margin: 11mm 11mm 12mm 11mm;
-  @bottom-left { content: "Probability I revision kit · Vibecoded by Alpharou9 with the help of Claude · CC BY-NC 4.0"; font: 6.5pt system-ui, sans-serif; color: #8a8f98; vertical-align: middle; }
+  @bottom-left { content: "Proba from zero · Probability I revision kit · Vibecoded by Alpharou9 with the help of Claude · CC BY-NC 4.0"; font: 6.5pt system-ui, sans-serif; color: #8a8f98; vertical-align: middle; }
   @bottom-right { content: counter(page) " / " counter(pages); font: 6.5pt system-ui, sans-serif; color: #8a8f98; vertical-align: middle; } }
 html { -webkit-print-color-adjust: exact; }
 body { font-family: "Segoe UI", Arial, sans-serif; font-size: ${base}pt; line-height: 1.32; color: #000; }
