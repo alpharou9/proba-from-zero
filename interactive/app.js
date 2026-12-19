@@ -233,6 +233,11 @@
   }
   function viewHelp() {
     app.replaceChildren(h('section', { class: 'page narrow' },
+      h('div', { class: 'hook' },
+        h('div', { class: 'hook-big' }, 'From zero to exam-ready in about 45 hours'),
+        h('div', { class: 'hook-grid' },
+          [['4 h', 'prerequisites'], ['5 h', 'course summary'], ['20 h', '41 exercises'], ['15 h', 'mock + 5 real finals']].map(([t, l]) => h('div', {}, h('strong', {}, t), h('span', {}, l)))),
+        h('div', { class: 'hook-sub' }, 'About 3 weeks at 2 hours a day. Already solid on the basics? Count about 30 hours.')),
       h('h1', {}, 'How to use this kit'),
       h('p', {}, h('a', { class: 'btn primary', href: '#/exercises' }, 'Start the exercises →')),
       h('ol', { class: 'howto' },
