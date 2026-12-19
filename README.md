@@ -23,6 +23,10 @@ On the site: try each exercise on paper, then reveal the solution one step at a 
 
 ## Screenshots
 
+**Guide** (the first page): how to use the kit, and keyboard shortcuts.
+
+![Guide page](screenshots/guide.png)
+
 **Exercises**: reveal the solution one step at a time, then rate yourself.
 
 ![Exercises page](screenshots/exercises.png)
@@ -39,9 +43,6 @@ On the site: try each exercise on paper, then reveal the solution one step at a 
 
 ![PDFs page](screenshots/pdfs.png)
 
-**Guide**: how to use the kit, and keyboard shortcuts.
-
-![Guide page](screenshots/guide.png)
 
 ---
 

@@ -234,6 +234,7 @@
   function viewHelp() {
     app.replaceChildren(h('section', { class: 'page narrow' },
       h('h1', {}, 'How to use this kit'),
+      h('p', {}, h('a', { class: 'btn primary', href: '#/exercises' }, 'Start the exercises →')),
       h('ol', { class: 'howto' },
         h('li', {}, h('strong', {}, 'Learn one chapter at a time. '), 'Read its section of the summary, then do its exercises here. Do not read the whole summary first.'),
         h('li', {}, h('strong', {}, 'Always try on paper first. '), 'Then reveal the solution one step at a time: stop at the first step you did differently, and understand it before going on.'),
@@ -255,11 +256,11 @@
   // ---------- router, keys, theme ----------
   let keys = {};
   function route() {
-    const [, sec, arg] = (location.hash || '#/exercises').split('/');
-    document.querySelectorAll('.tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === (sec || 'exercises')));
+    const [, sec, arg] = (location.hash || '#/help').split('/');
+    document.querySelectorAll('.tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === (sec || 'help')));
     if (sec === 'exams') arg ? viewExam(arg) : viewExamList();
     else if (sec === 'pdfs') viewPdfs();
-    else if (sec === 'help') viewHelp();
+    else if (!sec || sec === 'help') viewHelp();
     else viewExercises(+arg || +(state.lastEx || 1));
     if (sec === 'exercises' && arg) { state.lastEx = +arg; save(); }
   }
@@ -271,7 +272,7 @@
     if (f) { ev.preventDefault(); f(); }
   });
   document.getElementById('theme').addEventListener('click', () => {
-    const dark = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    const dark = document.documentElement.dataset.theme === 'dark';
     state.theme = dark ? 'light' : 'dark'; document.documentElement.dataset.theme = state.theme; save();
   });
   route();
