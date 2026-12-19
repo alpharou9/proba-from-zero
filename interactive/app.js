@@ -245,6 +245,8 @@
         [['N or Space', 'next step'], ['T', 'show the tool (hint)'], ['A', 'show the answer'], ['← →', 'previous / next exercise']].map(([k, v]) => h('tr', {}, h('td', {}, h('kbd', {}, k)), h('td', {}, v)))),
       h('h2', {}, 'How the solutions are written'),
       html(D.exIntro),
+      h('h2', {}, 'Found a mistake?'),
+      h('p', {}, 'Send an email to ', h('a', { href: 'mailto:nakkach.farouk@esprit.tn?subject=Proba%20from%20zero%3A%20mistake%20report' }, 'nakkach.farouk@esprit.tn'), ' with the exercise or exam number and what looks wrong. Thank you!'),
       h('h2', {}, 'Your progress'),
       h('p', {}, 'Your ratings and scores are saved in this browser only (nothing is sent anywhere).'),
       h('button', { class: 'btn ghost', onclick: () => { if (confirm('Erase all your ratings and scores in this browser?')) { state.ex = {}; state.exams = {}; save(); route(); } } }, 'Reset my progress'),

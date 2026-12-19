@@ -121,6 +121,7 @@ On GitHub: **Settings → Pages → Deploy from a branch → `main` / root**. Th
 
 ## Credits, license and disclaimer
 
+- **Found a mistake?** Email [nakkach.farouk@esprit.tn](mailto:nakkach.farouk@esprit.tn?subject=Proba%20from%20zero%3A%20mistake%20report) with the exercise or exam number and what looks wrong.
 - **Made by** Alpharou9, vibecoded with the help of Claude (Anthropic).
 - **License:** [CC BY-NC 4.0](LICENSE). You may share and adapt this kit for non-commercial use, as long as you credit it and say what you changed.
 - **Not covered by the license:** the past exam statements, which belong to their authors and are shared here, translated, for revision only; and KaTeX (MIT License, in `interactive/assets/katex/`).
