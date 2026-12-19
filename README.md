@@ -52,10 +52,10 @@ On the site: try each exercise on paper, then reveal the solution one step at a 
 |---|---|---:|---|
 | 1 | [Prerequisites from zero](pdf/1-prerequisites-from-zero.pdf) | 5 | Sets, counting, series, derivatives, integrals, double integrals, complex numbers, matrices. Start here if your basics are shaky. |
 | 2 | [Summary — color](pdf/2-summary-color.pdf) · [black & white](pdf/2-summary-bw.pdf) | 12 | Every definition, theorem and formula of Chapters 1–5, each with a **"use when"** cue. Ends with a one-page **decision card** ("the question says… → do this") and the list of errors found in the official material. |
-| 3 | [Exercises](pdf/3-exercises.pdf) | 26 | 41 exercises from warm-up (★) to exam level (★★★), solutions at the end. |
+| 3 | [Exercises](pdf/3-exercises.pdf) | 33 | 41 exercises from warm-up (★) to exam level (★★★), solutions at the end. |
 | 4 | [Exam patterns](pdf/4-exam-patterns.pdf) | 6 | What the real finals and the DS ask, ranked by how often, with a recipe for each pattern. |
 | 5 | [Mock exam](pdf/5-mock-exam.pdf) · [solutions](pdf/5-mock-exam-solutions.pdf) | 2 + 8 | A 1 h 30 practice final with marking. |
-| 6 | [Real finals 2018–2021](pdf/6-real-finals.pdf) · [solutions](pdf/6-real-finals-solutions.pdf) | 6 + 17 | The 5 real ESPRIT finals (Jan 2021, Mar 2019, Jan 2018 ×2, Jun 2018), translated, one per page, with step-by-step solutions checked numerically. |
+| 6 | [Real finals 2018–2021](pdf/6-real-finals.pdf) · [solutions](pdf/6-real-finals-solutions.pdf) | 6 + 18 | The 5 real ESPRIT finals (Jan 2021, Mar 2019, Jan 2018 ×2, Jun 2018), translated, one per page, with step-by-step solutions checked numerically. |
 
 **Printing:** A4, one-sided. The summary is worth printing in color; the rest prints fine in black and white. Print the solution files separately so you don't see them while practising.
 

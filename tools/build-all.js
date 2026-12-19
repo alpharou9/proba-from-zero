@@ -11,12 +11,12 @@ const pdfs = [
   ['1-prerequisites-from-zero', '1-prerequisites-from-zero', []],
   ['2-summary', '2-summary-color', ['--dense', '--color', '--lines']],
   ['2-summary', '2-summary-bw', ['--dense', '--lines']],
-  ['3-exercises', '3-exercises', ['--airy']],
+  ['3-exercises', '3-exercises', ['--airy', '--lines']],
   ['4-exam-patterns', '4-exam-patterns', []],
-  ['5-mock-exam', '5-mock-exam', []],
-  ['5-mock-exam-solutions', '5-mock-exam-solutions', ['--airy']],
-  ['6-real-finals', '6-real-finals', []],
-  ['6-real-finals-solutions', '6-real-finals-solutions', ['--airy']],
+  ['5-mock-exam', '5-mock-exam', ['--lines']],
+  ['5-mock-exam-solutions', '5-mock-exam-solutions', ['--airy', '--lines']],
+  ['6-real-finals', '6-real-finals', ['--lines']],
+  ['6-real-finals-solutions', '6-real-finals-solutions', ['--airy', '--lines']],
 ];
 
 const what = process.argv[2] || 'all';

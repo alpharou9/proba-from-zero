@@ -28,11 +28,13 @@ katexCss = katexCss.replace(/url\(fonts\//g, 'url(' + fontUrl);
 // Tables, headings, display math and HTML are left alone.
 function oneFactPerLine(text) {
   const ABBR = /(?<!\bi\.i\.d\.|\be\.g\.|\bi\.e\.|\bresp\.|\bvs\.|\bcf\.|\bprob\.|\bindep\.|\ba\.s\.|\br\.v\.|\bEx\.|\bex\.|\bapprox\.|\bcont\.|\bch\.|\bp\.)/;
-  const SPLIT = new RegExp(String.raw`(?<=[.?])` + ABBR.source + String.raw`\s+(?=[A-Z(\u0000*⚠])|(?<=;)\s+|\s+·\s+`);
+  // A sentence end, but not before a points mark like "(0.5)"; " · " only splits lines that hold formulas.
+  const SENT = String.raw`(?<=[.?])` + ABBR.source + String.raw`\s+(?=[A-Z(\u0000*⚠])(?!\(\d)|(?<=;)\s+`;
+  const SPLIT_MATH = new RegExp(SENT + String.raw`|\s+·\s+`), SPLIT_TEXT = new RegExp(SENT);
   const breakLine = (line) => {
     const math = [];
     const t = line.replace(/\$\$[\s\S]+?\$\$|\$(?:\\.|[^\\$\n])+?\$/g, (m) => `\u0000${math.push(m) - 1}\u0000`);
-    return t.split(SPLIT).map((x) => x.replace(/\u0000(\d+)\u0000/g, (_, i) => math[+i]).trim()).filter(Boolean).join('<br>');
+    return t.split(math.length ? SPLIT_MATH : SPLIT_TEXT).map((x) => x.replace(/\u0000(\d+)\u0000/g, (_, i) => math[+i]).trim()).filter(Boolean).join('<br>');
   };
   let inMath = false, prev = '';
   return text.split(/\r?\n/).map((l) => {
