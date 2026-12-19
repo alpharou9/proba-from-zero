@@ -88,7 +88,7 @@ Lines 2 and 3 are lines 1 differentiated once and twice. Also: $\sum_{k=0}^\inft
 
 ## 6. Integrals
 
-**Basic antiderivatives:** $\int x^n dx=\frac{x^{n+1}}{n+1}$, $\int e^{ax}dx=\frac{e^{ax}}{a}$ (also when $a$ is **complex**), $\int\frac{dx}{x}=\ln\lvert x\rvert$, $\int\frac{dx}{(1+x)^2}=-\frac1{1+x}$, $\int\frac{2x}{a^2+x^2}dx=\ln(a^2+x^2)$, $\int x e^{-x^2/2}dx=-e^{-x^2/2}$.
+**Basic antiderivatives:** $\int x^n dx=\frac{x^{n+1}}{n+1}$ · $\int e^{ax}dx=\frac{e^{ax}}{a}$ (also when $a$ is **complex**) · $\int\frac{dx}{x}=\ln\lvert x\rvert$ · $\int\frac{dx}{(1+x)^2}=-\frac1{1+x}$ · $\int\frac{2x}{a^2+x^2}dx=\ln(a^2+x^2)$ · $\int x e^{-x^2/2}dx=-e^{-x^2/2}$.
 
 **Improper integral to $+\infty$:** compute the antiderivative, take the limit.
 $$\int_0^{+\infty}\lambda e^{-\lambda x}dx=\big[-e^{-\lambda x}\big]_0^{+\infty}=0-(-1)=1 .$$

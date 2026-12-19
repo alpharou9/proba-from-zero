@@ -8,11 +8,11 @@ const { execFileSync } = require('child_process');
 
 const root = path.join(__dirname, '..');
 const pdfs = [
-  ['1-prerequisites-from-zero', '1-prerequisites-from-zero', []],
+  ['1-prerequisites-from-zero', '1-prerequisites-from-zero', ['--lines']],
   ['2-summary', '2-summary-color', ['--dense', '--color', '--lines']],
   ['2-summary', '2-summary-bw', ['--dense', '--lines']],
   ['3-exercises', '3-exercises', ['--airy', '--lines']],
-  ['4-exam-patterns', '4-exam-patterns', []],
+  ['4-exam-patterns', '4-exam-patterns', ['--lines']],
   ['5-mock-exam', '5-mock-exam', ['--lines']],
   ['5-mock-exam-solutions', '5-mock-exam-solutions', ['--airy', '--lines']],
   ['6-real-finals', '6-real-finals', ['--lines']],
