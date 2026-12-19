@@ -168,7 +168,7 @@ $$f(x,y)=\begin{cases}k\,e^{-y} & \text{if } 0<x<y;\\ 0 & \text{otherwise.}\end{
 
 ## Final exam — 3 January 2018 (4 DS)
 
-**ESPRIT · Main session · Semester 1 · Class: 4 DS · Probability 1 · 1 page · 13:30 · Duration: 1 h 30 · No documents, no calculator, no internet.** *(The hints at the end were added on a second page of the file; they were not part of the 1-page exam.)*
+**ESPRIT · Main session · Semester 1 · Class: 4 DS · Probability 1 · 1 page · 13:30 · Duration: 1 h 30 · No documents, no calculator, no internet.** *(The header says 1 page, but the file has a second page: it holds question 3(b) and the hints below.)*
 
 ### Exercise 1
 
@@ -203,7 +203,7 @@ Let $(X_i)_{i\in\mathbb N^*}$ be a sequence of independent Bernoulli random vari
 **Hints printed on the paper** (a short answer key):
 
 1. $P(Y_n=1)=P(X_n=1,X_{n-1}=1)=p^2$; $P(Y_n=0)=P(X_n=0,X_{n-1}=1)+P(X_n=1,X_{n-1}=0)+P(X_n=0,X_{n-1}=0)=1-p^2$. *[The paper writes $P(Y_n=1)$ twice; the second one is $P(Y_n=0)$.]* Hence $E(Y_n)=p^2$ and $V(Y_n)=p^2(1-p^2)$.
-2. $E(S_n)=p^2$; $V(S_n)=\frac1{n^2}\left(\sum_iV(Y_i)+\sum_i\sum_{j\ne i}\mathrm{cov}(Y_i,Y_j)\right)$. With $Y_i=X_iX_{i-1}$, $Y_{i+1}=X_{i+1}X_i$, $Y_{i+2}=X_{i+2}X_{i+1}$: $Y_{i+1}$ and $Y_i$ are **dependent** *[the paper says "independent" here by mistake]*, while $Y_{i+2}$ and $Y_i$ are independent, so $\mathrm{cov}(Y_{i+1},Y_i)\ne0$ and $\mathrm{cov}(Y_{i+2},Y_i)=0$. Then $V(S_n)=\frac1{n^2}\left(np^2(1-p^2)+2\sum_i\mathrm{cov}(Y_i,Y_{i+1})\right)$, with $\mathrm{cov}(Y_i,Y_{i+1})=E(X_i^2X_{i-1}X_{i+1})-p^4=p^3(1-p)$, so $V(S_n)\le\frac kn$.
+2. $E(S_n)=p^2$; $V(S_n)=\frac1{n^2}\left(\sum_iV(Y_i)+\sum_i\sum_{j\ne i}\mathrm{cov}(Y_i,Y_j)\right)$. With $Y_i=X_iX_{i-1}$, $Y_{i+1}=X_{i+1}X_i$, $Y_{i+2}=X_{i+2}X_{i+1}$: $Y_{i+1}$ and $Y_i$ are **dependent** *[the paper says "independent" here by mistake]*, while $Y_{i+2}$ and $Y_i$ are independent, so $\mathrm{cov}(Y_{i+1},Y_i)\ne0$ and $\mathrm{cov}(Y_{i+2},Y_i)=0$. Then $V(S_n)=\frac1{n^2}\left(np^2(1-p^2)+2\sum_i\mathrm{cov}(Y_i,Y_{i+1})\right)$, with $\mathrm{cov}(Y_i,Y_{i+1})=E(X_i^2X_{i-1}X_{i+1})-p^4=p^3(1-p)$, so $V(S_n)\le\frac kn$. *[The paper writes $V(S_n)=\frac kn$; it is only a bound, since there are $n-1$ neighbouring pairs, not $n$.]*
 3. By Bienaymé–Chebyshev, $0\le P(\lvert S_n-p^2\rvert\ge\varepsilon)\le\frac k{n\varepsilon^2}$, so $S_n$ converges in probability to $p^2$.
 
 <div class="pb"></div>

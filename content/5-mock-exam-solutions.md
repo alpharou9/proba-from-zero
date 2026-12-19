@@ -309,7 +309,7 @@ If you score below 10/20, redo the matching parts of the summary and the exercis
 
 3. Compare: Chebyshev only **guarantees** at least $0.75$ (true for every law, but rough). The CLT gives the realistic value, about $0.95$.
 
-> **Answer.** $P(64<S<96)\approx0.954$. That is much more than the $0.75$ bound, and both are consistent.
+> **Answer.** $P(64<S<96)\approx0.954$. That is much more than the $0.75$ bound, and both are consistent. (This is without continuity correction, as in the course; the exact binomial value is about $0.948$.)
 
 ### Q4 (0.75) — $F_n\to0.2$ in probability
 
