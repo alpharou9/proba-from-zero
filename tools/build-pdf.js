@@ -22,7 +22,29 @@ let katexCss = fs.readFileSync(path.join(katexDir, 'katex.min.css'), 'utf8');
 const fontUrl = 'file:///' + path.join(katexDir, 'fonts').replace(/\\/g, '/') + '/';
 katexCss = katexCss.replace(/url\(fonts\//g, 'url(' + fontUrl);
 
-const body = marked.parse(src);
+// --lines: one fact per line, like the interactive page. Breaks every prose line, list item and
+// "Use when" quote at sentence ends, at ";" and at the " · " separators (never inside math);
+// an indented continuation line of a list item starts on a new line too.
+// Tables, headings, display math and HTML are left alone.
+function oneFactPerLine(text) {
+  const ABBR = /(?<!\bi\.i\.d\.|\be\.g\.|\bi\.e\.|\bresp\.|\bvs\.|\bcf\.|\bprob\.|\bindep\.|\ba\.s\.|\br\.v\.|\bEx\.|\bex\.|\bapprox\.|\bcont\.|\bch\.|\bp\.)/;
+  const SPLIT = new RegExp(String.raw`(?<=[.?])` + ABBR.source + String.raw`\s+(?=[A-Z(\u0000*⚠])|(?<=;)\s+|\s+·\s+`);
+  const breakLine = (line) => {
+    const math = [];
+    const t = line.replace(/\$\$[\s\S]+?\$\$|\$(?:\\.|[^\\$\n])+?\$/g, (m) => `\u0000${math.push(m) - 1}\u0000`);
+    return t.split(SPLIT).map((x) => x.replace(/\u0000(\d+)\u0000/g, (_, i) => math[+i]).trim()).filter(Boolean).join('<br>');
+  };
+  let inMath = false, prev = '';
+  return text.split(/\r?\n/).map((l) => {
+    const tr = l.trim(), before = prev; prev = tr;
+    if (tr.startsWith('$$')) { if (!(tr.length > 2 && tr.endsWith('$$'))) inMath = !inMath; return l; }
+    if (inMath || !tr || /^(\||#|<|---)/.test(tr)) return l;
+    const m = /^(\s*(?:>\s*)?(?:[-*+]\s+|\d+\.\s+)?)(.*)$/.exec(l);
+    const cont = !m[1].trim() && /^\s+/.test(l) && before && !/^(\||#|<|\$\$)/.test(before);
+    return m[1] + (cont ? '<br>' : '') + breakLine(m[2]);
+  }).join('\n');
+}
+const body = marked.parse(flags.includes('--lines') ? oneFactPerLine(src) : src);
 const base = dense ? 9.6 : 11;
 const css = `
 @page { size: A4; margin: 11mm 11mm 12mm 11mm;

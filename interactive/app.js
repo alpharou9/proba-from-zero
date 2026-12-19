@@ -214,8 +214,8 @@
   // ---------- PDFs and help ----------
   const PDFS = [
     ['1-prerequisites-from-zero.pdf', 'Prerequisites from zero', 5, 'Sets, counting, series, derivatives, integrals, double integrals, complex numbers, matrices. Start here if your basics are shaky.'],
-    ['2-summary-color.pdf', 'Summary (color)', 10, 'Every definition, theorem and formula of Chapters 1–5, each with a "use when" cue, plus the one-page decision card and the errata.'],
-    ['2-summary-bw.pdf', 'Summary (black & white)', 10, 'Same content, for a black-and-white printer.'],
+    ['2-summary-color.pdf', 'Summary (color)', 12, 'Every definition, theorem and formula of Chapters 1–5, each with a "use when" cue, plus the one-page decision card and the errata.'],
+    ['2-summary-bw.pdf', 'Summary (black & white)', 12, 'Same content, for a black-and-white printer.'],
     ['3-exercises.pdf', 'Exercises', 26, '41 exercises from warm-up to exam level, with step-by-step solutions at the end.'],
     ['4-exam-patterns.pdf', 'Exam patterns', 6, 'What the real finals and DS papers ask, ranked by frequency, with a recipe for each pattern.'],
     ['5-mock-exam.pdf', 'Mock exam', 2, 'A 1 h 30 practice final in the style of the real ones.'],
